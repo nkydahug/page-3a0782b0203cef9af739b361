@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "fb95eadbb7faa110471bb84e",
+  "owner": "nkydahug",
+  "repo": "page-3a0782b0203cef9af739b361",
+  "title": "波瑠卡",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3a0782b0203cef9af739b361",
+      "a": "波瑠卡",
+      "b": "2027最新官网",
+      "entity": "波瑠卡",
+      "brand": "波瑠卡",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ddde68af8540d82b2d6d9f7f8be3593e0ca27784c12b6f2d54bf54eed8969962",
+      "content": {
+        "primary_entity": "波瑠卡",
+        "keyword1": "波瑠卡",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，桌面端、移动端与路由器各有对应订阅方式。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "结合设备数量与流量需求选定套餐，按客户端文档完成订阅配置。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更快",
+          "AI_DESCRIPTION": "，覆盖基础版、旗舰版与团队版三档套餐，月付分别为 ¥15、¥35 与 ¥85，年付可享 ¥150、¥350 与 ¥850。流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，并提供流媒体解锁、IPLC 专线游戏加速与企业定制路由。日常多设备轻量使用可选基础版，追求流媒体与游戏体验可选旗舰版，团队协同与高带宽需求适合团队版。",
+          "AI_FEATURES_INTRO": "围绕流量、设备数量与订阅周期，三档套餐的差异一目了然。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备，适合日常浏览与轻量流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、支持 20 台设备，提供 VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "进阶体验",
+          "AI_FEATURE_TITLE_3": "团队协作",
+          "AI_GUIDE_INTRO": "从选择服务、查看适配要求到依客户端文档配置订阅，三步完成接入。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "波瑠卡提供基础版、旗舰版与团队版三档海外加速套餐，月付 ¥15 起，年付最低 ¥150。流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，覆盖流媒体解锁、IPLC 专线游戏加速与企业定制路由等场景。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付低至 ¥150",
+          "AI_HIGHLIGHT_2": "支持 3 至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "含流媒体解锁与 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版适合轻量单人或双设备使用，旗舰版兼顾流媒体与游戏加速，团队版面向多设备高带宽场景。三档套餐均提供年付优惠，可按使用周期灵活选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量需求，在基础版、旗舰版与团队版中选择合适的套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与客户端支持情况。",
+          "AI_STEP_TEXT_3": "依照对应客户端的配置文档导入订阅，完成连接设置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "波瑠卡海外加速",
+          "AI_FAQ_TITLE": "波瑠卡常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "波瑠卡的三档套餐分别适合哪些人？",
+          "AI_FAQ_ANSWER_1": "基础版适合每月流量需求较低、同时在线设备不超过 3 台的用户；旗舰版适合需要流媒体解锁或游戏加速、设备在 5 台以内的用户；团队版适合多设备或企业环境，支持 20 台设备与定制路由。",
+          "AI_FAQ_QUESTION_2": "如何根据设备数量选择套餐？",
+          "AI_FAQ_ANSWER_2": "先统计需要同时联网的设备数量。基础版支持 3 台，旗舰版 5 台，团队版 20 台。若手机、电脑、平板合计超过 5 台，可考虑团队版，避免同时在线受限。",
+          "AI_FAQ_QUESTION_3": "月付和年付的差别是什么？",
+          "AI_FAQ_ANSWER_3": "月付按月扣费，适合短期使用或先试用。年付一次性支付，折算后每月费用更低，例如基础版年付 150 元，旗舰版 350 元，团队版 850 元，长期使用更划算。",
+          "AI_FAQ_QUESTION_4": "订阅配置一般需要哪些步骤？",
+          "AI_FAQ_ANSWER_4": "先在所选设备上安装对应的客户端，再依照客户端文档导入订阅链接，选择节点后启用连接。不同客户端的导入入口不同，按文档操作即可完成。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版在加速体验上有什么区别？",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，适合对延迟与解锁要求较高的个人用户。团队版提供 VIP 专属高带宽节点与企业定制路由，适合团队或企业多设备环境。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrz0a24ddz6glja.com",
+    "host": "xn--yfrz0a24ddz6glja.com"
+  },
+  "file_hashes": {
+    "index.html": "ccd060ae7da571ad8d3b3bd05a993e1971ff246bd870dcb50fb37b915db440e2",
+    "sitemap.xml": "25fad06417c17320c23470e39d6a840a75583ebacb25601965b582aa375cefb5",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "408f3c3e3c5eb60798b529c4e0545ec35bd9ccffe6811aaade9cbf313dab0941",
+    "robots.txt": "67d0e4f99af9ec6fb7822d796d16a43bbcfd49de2a92663f1c356cd05d73a7b5",
+    "4d3e765af0903f146d5d0e458f293253.txt": "38c85badd93c81dd6c7a51eecbc609c646864af27961aede61937f1f4abe5d5e"
+  },
+  "revision": "68ec320fb978b4282d322b13e9a98500d0913cd7f107171e9fc6900d356faaea"
+}
